@@ -22,7 +22,7 @@
 
 I build the systems that online businesses run on. AI agents, automations, CRM pipelines and the dashboards that show where the money comes from.
 
-In 2024 I co-founded **[AIdaptics](https://aidaptics.com)**. We build the backend for info businesses, growth operators and ecom brands, from the first ad click to the closed sale. I care about two things: the system must not break, and every number must be correct.
+In 2025 I co-founded **[AIdaptics](https://aidaptics.com)**. We build the backend for info businesses, growth operators and ecom brands, from the first ad click to the closed sale. I care about two things: the system must not break, and every number must be correct.
 
 ```ts
 const now = {
